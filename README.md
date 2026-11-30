@@ -19,7 +19,7 @@ I have a vision of making people more self-aware and confident through technolog
 
 - Reorganized a device-dependent AI agent workflow into a reproducible, device-independent development environment.
 - Identified security risks in existing development workflows and implemented due measures.
-- Implemented a four-stage delivery workflow across development, staging, and production environments.
+- Implemented a three-stage delivery workflow across development, staging, and production environments.
 - Improved onboarding documentation and repository initialization for cross-developer collaboration.
 - Proposed terraform to manage AWS infrastructure
 
