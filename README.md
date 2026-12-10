@@ -1,9 +1,9 @@
 # Sehyun Kim (Paul)
 
-AI-native full-stack developer focused on Java, Spring Boot, and AWS.
+AI-native full-stack developer.
 
-I diagnose backend bottlenecks using measurable evidence and improve systems through practical architectural decisions.  <br>
-Currently building a collaborative development environment and deployment workflow at [ScaleUpSquad](https://github.com/scaleup-squad). <br>
+I can diagnose backend bottlenecks using measurable evidence and improve systems through practical architectural decisions.  <br>
+Currently working for [ScaleUpSquad](https://github.com/scaleup-squad) as a software engineer, with an emphasis on improving the contract management process by increasing the credibility of the monthly recurring revenue(MRR) <br>
 
 Passionate about music(I do bands), live performance, weightlifting, running, and socializing. <br>
 I have a vision of making people more self-aware and confident through technology.
@@ -17,10 +17,10 @@ I have a vision of making people more self-aware and confident through technolog
 ### ScaleUpSquad — Full Stack Developer Intern
 *Product Squad · Sep 2026 – Present*
 
+- Contract Data-Driven MRR Accuracy Improvement Project [2026-12-04 ~ Present].
+- Built & sold a customized CRM system for Korean Premium Brand Association.
 - Reorganized a device-dependent AI agent workflow into a reproducible, device-independent development environment.
 - Identified security risks in existing development workflows and implemented due measures.
-- Implemented a three-stage delivery workflow across development, staging, and production environments.
-- Improved onboarding documentation and repository initialization for cross-developer collaboration.
 
 ## Featured Projects
 
